@@ -64,7 +64,7 @@ export default function Hero() {
           </Link>
          
           <Link  
-            href="https://linkedin.com/in/muhammad-suleman-9aa056292"
+            href="https://linkedin.com/in/muhammad-sulemannn"
             target="_blank"
             className="group flex items-center gap-2 text-lg hover:underline"
             >

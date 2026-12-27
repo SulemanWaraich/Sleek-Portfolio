@@ -5,19 +5,19 @@ export const siteConfig = {
   name: user.name,
   title: user.name + " - " + user.role,
   description:
-    "Software engineer specializing in full-stack web development, AWS cloud infrastructure, and social media analytics. Building scalable applications with React, Next.js, and TypeScript.",
-  url: "https://ankurgajurel.com.np",
+    "Software engineer specializing in full-stack web development, fintech platforms, and AWS cloud infrastructure. Building scalable applications with React, Next.js, Node.js, and TypeScript.",
+  url: "https://muhammad-suleman.netlify.app",
   ogImage: "/og.png",
   links: {
     twitter: "https://twitter.com/Suleman_devx",
     github: "https://github.com/SulemanWaraich",
-    linkedin: "https://linkedin.com/in/muhammad-suleman-96463b200",
+    linkedin: "https://linkedin.com/in/muhammad-sulemannn",
   },
   creator: "@Suleman_devx",
   authors: [
     {
       name: "Muhammad Suleman",
-      url: "https://ankurgajurel.com.np",
+      url: "https://muhammad-suleman.netlify.app",
     },
   ],
   keywords: [
@@ -29,7 +29,7 @@ export const siteConfig = {
     "Backend Developer",
     "AWS",
     "Cloud Infrastructure",
-    "Social Media Analytics",
+    "Fintech",
     "React",
     "Next.js",
     "TypeScript",
@@ -74,8 +74,8 @@ export const siteMetadata: Metadata = {
       template: `%s | ${siteConfig.name}`,
     },
     description: siteConfig.description,
-    site: "@ankurgajurel",
-    creator: "@ankurgajurel",
+    site: "@Suleman_devx",
+    creator: "@Suleman_devx",
     images: [siteConfig.ogImage],
   },
   robots: {

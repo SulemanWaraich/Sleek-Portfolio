@@ -8,21 +8,21 @@ export const skills: Skill[] = [
   {
     id: "cloud-devops",
     title: "cloud",
-    items: ["AWS", "DigitalOcean", "GitHub Actions", "Docker", "Kubernetes"],
+    items: ["AWS", "Docker", "GitHub Actions", "Nginx", "Vercel"],
   },
   {
     id: "frontend",
     title: "frontend",
-    items: ["Next.js", "React", "Tailwind CSS", "Framer Motion", "React Query"],
+    items: ["Next.js", "React", "Tailwind CSS", "Redux Toolkit", "React Query"],
   },
   {
     id: "backend",
     title: "backend",
-    items: ["Node.js", "Express", "Nest.js", "GraphQL", "PostgreSQL", "Strapi"],
+    items: ["Node.js", "Express", "FastAPI", "PostgreSQL", "Prisma", "Redis"],
   },
   {
     id: "languages-tools",
     title: "language & tools",
-    items: ["TypeScript", "JavaScript", "Go", "Git", "Linux", "Vim"],
+    items: ["TypeScript", "JavaScript", "Python", "SQL", "Git", "Linux"],
   },
 ];

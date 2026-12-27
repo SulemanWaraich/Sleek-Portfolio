@@ -9,7 +9,7 @@ export const user = {
     title: "",
     subtitle: "Software Engineer",
     userExcerpt:
-      "i build things. from web apps to ai products. currently working with rag, voice ai, and video generation.",
+      "i build things. from fintech platforms to full-stack web apps. currently building pakpay, a digital wallet and merchant payments platform.",
   },
   footer: {
     subtitle: "Software Engineer",
